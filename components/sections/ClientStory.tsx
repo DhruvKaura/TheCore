@@ -113,8 +113,8 @@ export default function ClientStory() {
 
           <div className="client-story__media">
             <Image
-  src="/images/testimonials/lyndon-jay.webp"
-  alt="Lyndon Jay, Founder and CEO of Vitilia Botanicals"
+  src="/images/services/web-design-development/web-design-visual-01.webp"
+  alt="Website layouts and digital design elements in The Core Technology studio style"
   fill
   sizes="(max-width: 767px) 100vw, 42vw"
   className="client-story__image"
@@ -144,7 +144,7 @@ export default function ClientStory() {
               <div className="client-story__person">
                 <div className="client-story__avatar">
                   <Image
-                    src="/images/testimonials/lyndon-jay.webp"
+                    src="/images/work/vitilia/logo.png"
                     alt=""
                     fill
                     sizes="48px"

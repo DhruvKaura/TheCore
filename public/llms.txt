@@ -1,0 +1,17 @@
+# The Core Technology
+
+The Core Technology is a digital studio offering branding, web design and development, software solutions, e-commerce, SEO, social media marketing, cyber security, and IT support.
+
+## Main pages
+- [Home](/)
+- [About us](/about)
+- [Services](/services)
+- [Work](/work)
+- [Blog](/blog)
+- [Contact](/contact)
+
+## Contact
+- Email: info@thecoretechnology.com
+- Phone: +91 98770 27929 or +91 97794 01255
+
+Project details and service descriptions are available on their respective pages. For current availability, contact the studio directly.

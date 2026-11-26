@@ -31,10 +31,12 @@ export default function Footer() {
               <Image src="/images/brand/the-core-technology-logo.svg" alt="The Core Technology" width={230} height={85} />
             </Link>
             <address className="site-footer__contact">
-              <a href="tel:+919877027929"><span aria-hidden="true">↗</span>+91 98770 27929</a>
-              <a href="tel:+919779401255"><span aria-hidden="true">↗</span>+91 97794 01255</a>
-              <a href="mailto:info@thecoretechnology.com"><span aria-hidden="true">↗</span>info@thecoretechnology.com</a>
-              <p><span aria-hidden="true">⌖</span>Visit us — Coming soon</p>
+              <div className="site-footer__phones">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M21 16.5v3a2 2 0 0 1-2.2 2A18.4 18.4 0 0 1 2.5 5.2 2 2 0 0 1 4.5 3h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 1.8l-1.3 1.3a14 14 0 0 0 5.1 5.1l1.3-1.3a2 2 0 0 1 1.8-.6l3 .5a2 2 0 0 1 1.7 2Z" /></svg>
+                <a href="tel:+919877027929">+91 98770 27929</a>
+                <a href="tel:+919779401255">+91 97794 01255</a>
+              </div>
+              <a href="mailto:info@thecoretechnology.com"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m3 6 9 7 9-7" /></svg>info@thecoretechnology.com</a>
             </address>
           </div>
 
@@ -51,8 +53,9 @@ export default function Footer() {
           <div className="site-footer__column">
             <h2>Social</h2>
             <ul>
-              {/* Profile URLs are pending; do not send visitors to guessed accounts. */}
-              {["Instagram", "X", "LinkedIn"].map((name) => <li key={name}><span className="site-footer__pending">{name}</span></li>)}
+              <li><a href="https://www.instagram.com/the_core_technology/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+              <li><span className="site-footer__pending">X</span></li>
+              <li><a href="https://www.linkedin.com/company/thecoretechnology/posts/?viewAsMember=true" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
             </ul>
           </div>
         </div>
